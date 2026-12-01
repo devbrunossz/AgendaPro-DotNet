@@ -45,21 +45,6 @@ Projeto acadêmico desenvolvido para a disciplina **Desenvolvimento Web com .NET
 
 Na primeira inicialização, `EnsureCreated()` cria o banco e as tabelas automaticamente. Para um projeto de produção, recomenda-se substituir esse mecanismo por migrations e configurar credenciais seguras fora do repositório.
 
-## Publicar no GitHub
-
-Crie um repositório vazio no GitHub (por exemplo, `agendamento-servicos-dotnet`). Na pasta do projeto, execute:
-
-```bash
-git init
-git add .
-git commit -m "Projeto inicial: sistema de agendamento com .NET"
-git branch -M main
-git remote add origin https://github.com/SEU-USUARIO/agendamento-servicos-dotnet.git
-git push -u origin main
-```
-
-Troque `SEU-USUARIO` pelo seu usuário do GitHub. Não publique senhas ou dados pessoais reais.
-
 ## Estrutura
 
 ```text
