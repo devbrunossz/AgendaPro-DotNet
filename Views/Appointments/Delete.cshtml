@@ -1,0 +1,3 @@
+@model Appointment
+@{ ViewData["Title"] = "Excluir agendamento"; }
+<h1>Excluir agendamento</h1><div class="panel form-panel"><p>Confirma excluir o agendamento de <strong>@Model.User?.Name</strong> para <strong>@Model.Service?.Name</strong> em <strong>@Model.ScheduledAt.ToString("dd/MM/yyyy HH:mm")</strong>?</p><form asp-action="Delete"><input type="hidden" asp-for="Id"/><button class="btn btn-danger">Confirmar exclusão</button> <a asp-action="Index" class="btn btn-outline-secondary">Voltar</a></form></div>

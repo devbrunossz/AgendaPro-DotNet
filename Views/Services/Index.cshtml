@@ -1,0 +1,4 @@
+@model IEnumerable<Service>
+@{ ViewData["Title"] = "Serviços"; }
+<div class="section-head"><div><span class="eyebrow">CATÁLOGO</span><h1>Serviços</h1><p class="text-muted">Cadastre os serviços oferecidos e seus valores.</p></div><a class="btn btn-primary" asp-action="Create">+ Novo serviço</a></div>
+<div class="panel table-responsive"><table class="table align-middle mb-0"><thead><tr><th>Serviço</th><th>Descrição</th><th>Duração</th><th>Preço</th><th></th></tr></thead><tbody>@foreach(var s in Model){<tr><td class="fw-semibold">@s.Name</td><td>@s.Description</td><td>@s.DurationMinutes min</td><td>@s.Price.ToString("C")</td><td class="text-end"><a asp-action="Edit" asp-route-id="@s.Id">Editar</a> <span class="text-muted">·</span> <a class="text-danger" asp-action="Delete" asp-route-id="@s.Id">Excluir</a></td></tr>}@if(!Model.Any()){<tr><td colspan="5" class="text-center text-muted py-4">Nenhum serviço cadastrado.</td></tr>}</tbody></table></div>
